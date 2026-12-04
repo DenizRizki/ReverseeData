@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref } from 'vue';
+import { computed, nextTick, ref } from 'vue';
 import { CATEGORY_ORDER, materials } from '../materials';
 import MaterialIcon from '../components/MaterialIcon.vue';
 
@@ -34,6 +34,14 @@ const filtered = computed(() => {
 });
 
 const current = computed(() => materials.find((material) => material.name === selected.value));
+const panel = ref(null);
+
+async function selectMaterial(name) {
+  selected.value = name;
+  if (!window.matchMedia('(max-width: 860px)').matches) return;
+  await nextTick();
+  panel.value?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
 
 const stageRows = computed(() => {
   if (!current.value) return [];
@@ -98,7 +106,7 @@ function barWidth(rate) {
             class="mat-item"
             :class="{ 'is-active': material.name === selected }"
             :aria-pressed="material.name === selected"
-            @click="selected = material.name"
+            @click="selectMaterial(material.name)"
           >
             <MaterialIcon :name="material.name" />
             <span class="mat-item__name">{{ material.name }}</span>
@@ -108,7 +116,7 @@ function barWidth(rate) {
         <p v-if="!filtered.length" class="arc__empty">No materials match that search.</p>
       </aside>
 
-      <article v-if="current" class="mat-panel">
+      <article v-if="current" ref="panel" class="mat-panel">
         <header class="mat-panel__head">
           <span class="mat-panel__icon"><MaterialIcon :name="current.name" /></span>
           <div>
