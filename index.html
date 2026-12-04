@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A fan-made archive of Reverse: 1999 arcanists — stats, afflatus, voice actors and more."
+    />
+    <meta name="theme-color" content="#0d0e12" />
+    <title>ReverseeData — Reverse: 1999 Database</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        background: #0d0e12;
+      }
+
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background: #0d0e12;
+        color: #efece6;
+        font-family: Inter, system-ui, sans-serif;
+        transition: opacity 0.45s ease, visibility 0.45s;
+      }
+
+      #splash.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .splash__inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 24px;
+        text-align: center;
+      }
+
+      .splash__gif {
+        width: 150px;
+        height: 150px;
+        object-fit: contain;
+      }
+
+      .splash__brand {
+        margin: 0;
+        color: #e5b84b;
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 27px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+      }
+
+      .splash__text {
+        margin: 0;
+        color: #9ea3b2;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .splash__gif {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="splash" role="status" aria-live="polite">
+      <div class="splash__inner">
+        <img class="splash__gif" src="/images/loading.gif" alt="" width="150" height="150" />
+        <p class="splash__brand">ReverseeData</p>
+        <p class="splash__text">Please wait, ReverseeData is loading…</p>
+      </div>
+    </div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

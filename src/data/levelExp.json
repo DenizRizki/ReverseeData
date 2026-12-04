@@ -1,0 +1,89 @@
+[
+  {
+    "rarity": [
+      5,
+      6
+    ],
+    "insight": 0,
+    "dust": 27700,
+    "sharpodonty": 15080
+  },
+  {
+    "rarity": [
+      5,
+      6
+    ],
+    "insight": 1,
+    "dust": 100200,
+    "sharpodonty": 53100
+  },
+  {
+    "rarity": [
+      5,
+      6
+    ],
+    "insight": 2,
+    "dust": 406700,
+    "sharpodonty": 137200
+  },
+  {
+    "rarity": [
+      5,
+      6
+    ],
+    "insight": 3,
+    "dust": 810880,
+    "sharpodonty": 400600
+  },
+  {
+    "rarity": [
+      4
+    ],
+    "insight": 0,
+    "dust": 20680,
+    "sharpodonty": 11200
+  },
+  {
+    "rarity": [
+      4
+    ],
+    "insight": 1,
+    "dust": 75040,
+    "sharpodonty": 39720
+  },
+  {
+    "rarity": [
+      4
+    ],
+    "insight": 2,
+    "dust": 304900,
+    "sharpodonty": 102790
+  },
+  {
+    "rarity": [
+      2,
+      3
+    ],
+    "insight": 0,
+    "dust": 16620,
+    "sharpodonty": 8900
+  },
+  {
+    "rarity": [
+      2,
+      3
+    ],
+    "insight": 1,
+    "dust": 60000,
+    "sharpodonty": 31860
+  },
+  {
+    "rarity": [
+      2,
+      3
+    ],
+    "insight": 2,
+    "dust": 244020,
+    "sharpodonty": 82320
+  }
+]
