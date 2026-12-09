@@ -13,7 +13,7 @@
   --garnet: #a62c3b;
   --garnet-deep: #6e1d27;
   --cobalt: #1d3a8a;
-  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
@@ -251,13 +251,14 @@ main {
   font-family: var(--font-display);
   font-size: clamp(46px, 7vw, 88px);
   font-weight: 600;
-  line-height: 0.92;
-  letter-spacing: -0.025em;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
 }
 
 .hero h1 em {
   color: var(--gold);
-  font-weight: 500;
+  font-style: normal;
+  font-weight: 600;
 }
 
 .hero__lede {
@@ -278,9 +279,9 @@ main {
   color: var(--gold);
   font-family: var(--font-display);
   font-size: clamp(56px, 8vw, 92px);
-  font-weight: 500;
-  line-height: 0.85;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
 }
 
 .hero__stat span {
@@ -806,7 +807,7 @@ main {
   font-family: var(--font-display);
   font-size: 28px;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.1;
 }
 
 .stage-card__body {
@@ -868,13 +869,14 @@ main {
   font-family: var(--font-display);
   font-size: clamp(38px, 5vw, 64px);
   font-weight: 600;
-  line-height: 0.94;
-  letter-spacing: -0.025em;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
 }
 
 .mat-head h1 em {
   color: var(--gold);
-  font-weight: 500;
+  font-style: normal;
+  font-weight: 600;
 }
 
 .mat-lede {
@@ -995,7 +997,7 @@ main {
   font-family: var(--font-display);
   font-size: clamp(28px, 3.4vw, 42px);
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.1;
   letter-spacing: -0.02em;
 }
 
@@ -1368,8 +1370,8 @@ main {
   font-family: var(--font-display);
   font-size: clamp(34px, 4vw, 54px);
   font-weight: 600;
-  line-height: 0.96;
-  letter-spacing: -0.025em;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
 }
 
 .arc__native {
@@ -1695,8 +1697,9 @@ main {
   border-left: 2px solid var(--gold);
   color: var(--ink-soft);
   font-family: var(--font-display);
-  font-size: 21px;
-  font-style: italic;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
   line-height: 1.5;
 }
 
