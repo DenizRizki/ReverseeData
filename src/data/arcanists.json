@@ -711,6 +711,7 @@
         "name": "Grounded in Imagination",
         "description": "An architect dreams without rules, but builds with discipline.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/cornerstone-1.webp",
         "imageFile": "Cornerstone Garment1.png"
       },
@@ -890,6 +891,7 @@
         "name": "Silence and Light",
         "description": "A daisy among the ruins, catching a beam of light. Please take it as a quiet call.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/everecho-1.webp",
         "imageFile": "Everecho Garment1.png"
       },
@@ -1095,6 +1097,7 @@
         "name": "Down a Dark Path",
         "description": "",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/ms-stranger-1.webp",
         "imageFile": "Ms. Stranger Garment1.png"
       },
@@ -1286,6 +1289,7 @@
         "name": "Song of the Self-Playing Instrument",
         "description": "Did you hear the instrument singing? It is a song about herself.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/coppelia-1.webp",
         "imageFile": "Coppélia Garment1.png"
       },
@@ -1492,6 +1496,7 @@
         "name": "The Migration of Her Heart",
         "description": "Fully fledged and ready for an epic journey.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/rhiannon-1.webp",
         "imageFile": "Rhiannon Garment1.png"
       }
@@ -1884,6 +1889,7 @@
         "name": "Between Spirits and Blossoms",
         "description": "The unheard and the unseen all find their way to her.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/ramona-1.webp",
         "imageFile": "Ramona Garment1.png"
       }
@@ -2084,6 +2090,7 @@
         "name": "Rain, Chaos and Fluttering",
         "description": "The world itself is a synthesis of chaos.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/lorentz-butterfly-1.webp",
         "imageFile": "Lorentz Butterfly Garment1.png"
       },
@@ -2293,6 +2300,7 @@
         "name": "Breaking Free from a Burning Cage",
         "description": "",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/cheng-heguang-1.webp",
         "imageFile": "Cheng Heguang Garment1.png"
       }
@@ -2469,6 +2477,7 @@
         "name": "The Everlasting Scribbler",
         "description": "",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/reed-1.webp",
         "imageFile": "Reed Garment1.png"
       }
@@ -2666,6 +2675,7 @@
         "name": "Downstream of Letting Go",
         "description": "",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/paper-heron-1.webp",
         "imageFile": "Paper Heron Garment1.png"
       }
@@ -2865,6 +2875,7 @@
         "name": "And This I Swear",
         "description": "She sacrifices herself to fulfill the true meaning of ancient oaths.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/marsha-1.webp",
         "imageFile": "Marsha Garment1.png"
       },
@@ -3071,6 +3082,7 @@
         "name": "A Wayward Intermission",
         "description": "",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/brume-1.webp",
         "imageFile": "Brume Garment1.png"
       }
@@ -3269,6 +3281,7 @@
         "name": "The Flowing Stream's Luster",
         "description": "It can be hazy, uncertain, fickle—and, most of all, beautiful.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/beryl-1.webp",
         "imageFile": "Beryl Garment1.png"
       }
@@ -3468,6 +3481,7 @@
         "name": "The Warmth She Knitted",
         "description": "Beneath that icy gaze beats a fiery heart.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/corvus-1.webp",
         "imageFile": "Corvus Garment1.png"
       },
@@ -3674,6 +3688,7 @@
         "name": "The Piper's Dream",
         "description": "In the long shadow of sunrise, she sits alone, savoring the scent of a fading dream.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/rubuska-1.webp",
         "imageFile": "Rubuska Garment1.png"
       },
@@ -3881,6 +3896,7 @@
         "name": "The Shackles of Sin",
         "description": "Yet create their own hell through the barrels of their cannons and guns.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/sentinel-1.webp",
         "imageFile": "Sentinel Garment1.png"
       },
@@ -4094,6 +4110,7 @@
         "name": "A Ceremony Among Friends",
         "description": "Sometimes, a well-ended adventure tastes sweeter than any nut.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/buddy-fairchild-1.webp",
         "imageFile": "Buddy Fairchild Garment1.png"
       }
@@ -4301,6 +4318,7 @@
         "name": "The Universe in the Rook's Shell",
         "description": "Weightless among the ruins of the past, falling becomes the way forward.",
         "source": "Obtainable from the Garment Shop in Version 2.8 for 880/US$6.99",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/kiperina-2.webp",
         "imageFile": "Kiperina Garment2.png"
       },
@@ -4508,6 +4526,7 @@
         "name": "Digital Jungle",
         "description": "Have a taste while it's still fresh.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/hissabeth-1.webp",
         "imageFile": "Hissabeth Garment1.png"
       },
@@ -4723,6 +4742,7 @@
         "name": "Before the Light Fades",
         "description": "Flowing on the blade's edged line, sometimes it burns, then fades in perfect time.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/name-day-1.webp",
         "imageFile": "Name Day Garment1.png"
       },
@@ -4929,6 +4949,7 @@
         "name": "Foreword",
         "description": "The ending writ before the tale unfolds, a secret fate the story holds.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/recoleta-1.webp",
         "imageFile": "Recoleta Garment1.png"
       },
@@ -5143,6 +5164,7 @@
         "name": "On the Red Carpet",
         "description": "The red carpet and the award, she eyes them with just a glance.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/noire-1.webp",
         "imageFile": "Noire Garment1.png"
       },
@@ -5349,6 +5371,7 @@
         "name": "Fading Ripples",
         "description": "The chip in the shell is one of inconsolable heartache.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/fatutu-1.webp",
         "imageFile": "Fatutu Garment1.png"
       },
@@ -5563,6 +5586,7 @@
         "name": "As the Sea Breeze Leads",
         "description": "With no constraints, a solo show, all sounds unleashed, ready to go.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/barcarola-1.webp",
         "imageFile": "Barcarola Garment1.png"
       },
@@ -5769,6 +5793,7 @@
         "name": "Lone Dancer",
         "description": "Rise and move, to the beat of the sublime rhythm.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/willow-1.webp",
         "imageFile": "Willow Garment1.png"
       },
@@ -5983,6 +6008,7 @@
         "name": "The Wayward Soul Returns",
         "description": "In this tranquil bliss she resides, amidst her calming breaths and sighs.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/lopera-1.webp",
         "imageFile": "Lopera Garment1.png"
       },
@@ -6189,6 +6215,7 @@
         "name": "All Seeing Light",
         "description": "One eye is blind, one keen in sight; one eye sees nothing, one sharp as a knife.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/argus-1.webp",
         "imageFile": "Argus Garment1.png"
       },
@@ -6395,6 +6422,7 @@
         "name": "Miss Horror",
         "description": "Shh. She and the baby are both here, waiting.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/tuesday-1.webp",
         "imageFile": "Tuesday Garment1.png"
       },
@@ -6609,6 +6637,7 @@
         "name": "The Universe Holds Its Breath",
         "description": "As the noise fades like the ebbing tide, she takes a moment to pause before dawn.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/mercuria-1.webp",
         "imageFile": "Mercuria Garment1.png"
       },
@@ -6823,6 +6852,7 @@
         "name": "Reflections within Reflections",
         "description": "She gazes into the mirror, and the mirror gazes back at her.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/kakania-1.webp",
         "imageFile": "Kakania Garment1.png"
       },
@@ -7044,6 +7074,7 @@
         "name": "Time to Pray",
         "description": "From every corner of the world they come, to dream deeply by the fountain's side.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/lorelei-1.webp",
         "imageFile": "Lorelei Garment1.png"
       }
@@ -7243,6 +7274,7 @@
         "name": "Measuring the World",
         "description": "A profound line engraved in a boundless world.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/windsong-1.webp",
         "imageFile": "Windsong Garment1.png"
       },
@@ -7466,6 +7498,7 @@
         "name": "Towards the Ideal Life",
         "description": "United in a common purpose, no matter where we come from.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/vila-1.webp",
         "imageFile": "Vila Garment1.png"
       },
@@ -7680,6 +7713,7 @@
         "name": "Corner on the Square",
         "description": "Look, who is watching? Listen, who is talking? Oh, it's you and me.",
         "source": "Obtain by reaching Insight II with Avgust",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/avgust-1.webp",
         "imageFile": "Avgust Garment1.png"
       }
@@ -7877,6 +7911,7 @@
         "name": "A Returning Wind",
         "description": "The last hesitation, on a page that stops abruptly.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/marcus-1.webp",
         "imageFile": "Marcus Garment1.png"
       },
@@ -8091,6 +8126,7 @@
         "name": "Polyphony",
         "description": "I am ... am I? I am. I AM!",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/isolde-1.webp",
         "imageFile": "Isolde Garment1.png"
       },
@@ -8305,6 +8341,7 @@
         "name": "The Breeze of Ease",
         "description": "A tale passed down to the mortal realm.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/getian-1.webp",
         "imageFile": "Getian Garment1.png"
       },
@@ -8512,6 +8549,7 @@
         "name": "In the Same River",
         "description": "The water constantly beckons, a soft whisper in her ear, luring her closer and closer until she forgets the biting cold.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/yenisei-1.webp",
         "imageFile": "Yenisei Garment1.png"
       },
@@ -8717,6 +8755,7 @@
         "name": "Red Desert Special Offer",
         "description": "Yes, she is always on her way.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/desert-flannel-1.webp",
         "imageFile": "Desert Flannel Garment1.png"
       },
@@ -8924,6 +8963,7 @@
         "name": "Sparrow, Hummingbird, Flower",
         "description": "—Lighting the way with the brightest spark, always.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/spathodea-1.webp",
         "imageFile": "Spathodea Garment1.png"
       },
@@ -9139,6 +9179,7 @@
         "name": "Flammy's Dream",
         "description": "And soon, it would become reality.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/ulu-1.webp",
         "imageFile": "Ulu Garment1.png"
       }
@@ -9337,6 +9378,7 @@
         "name": "The Perfect Number",
         "description": "A solitary leader.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/6-1.webp",
         "imageFile": "6 Garment1.png"
       },
@@ -9559,6 +9601,7 @@
         "name": "A Prime Number",
         "description": "The cornerstone of the numeric world.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/37-1.webp",
         "imageFile": "37 Garment1.png"
       },
@@ -9782,6 +9825,7 @@
         "name": "South of the Mountain",
         "description": "Until the day the snow melts.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/shamane-1.webp",
         "imageFile": "Shamane Garment1.png"
       },
@@ -9988,6 +10032,7 @@
         "name": "The Star Reader",
         "description": "Mankind is not different from the stars about them.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/kaalaa-baunaa-1.webp",
         "imageFile": "Kaalaa Baunaa Garment1.png"
       },
@@ -10202,6 +10247,7 @@
         "name": "Tambourine",
         "description": "There will always be a drumbeat for you to dance to.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/kanjira-1.webp",
         "imageFile": "Kanjira Garment1.png"
       },
@@ -10408,6 +10454,7 @@
         "name": "Screamism",
         "description": "A little monster under the sheets and a steadfast guardian of the heart.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/horropedia-1.webp",
         "imageFile": "Horropedia Garment1.png"
       },
@@ -10615,6 +10662,7 @@
         "name": "\"Sweet Dream\"",
         "description": "When those fluttering wings melted on her tongue, she could taste a blend of gardenia and peppermint oil.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/tooth-fairy-1.webp",
         "imageFile": "Tooth Fairy Garment1.png"
       },
@@ -10836,6 +10884,7 @@
         "name": "P-P-Pink Lady",
         "description": "She'll take you to see those friends of hers. Just remember—run faster.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/blonney-1.webp",
         "imageFile": "Blonney Garment1.png"
       },
@@ -11043,6 +11092,7 @@
         "name": "An Indigo Fluff",
         "description": "A superstar born under the spotlight.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/pickles-1.webp",
         "imageFile": "Pickles Garment1.png"
       },
@@ -11249,6 +11299,7 @@
         "name": "The Digger of Art",
         "description": "Love and peace. Love and peace.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/diggers-1.webp",
         "imageFile": "Diggers Garment1.png"
       },
@@ -11454,6 +11505,7 @@
         "name": "The Ramirez Style",
         "description": "\"The imagination that goes beyond a thief's.\"",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/melania-1.webp",
         "imageFile": "Melania Garment1.png"
       },
@@ -11666,6 +11718,7 @@
         "name": "Order of St. Gabriel",
         "description": "Amid the passing of time, the one thing that remains the same is the pure belief.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/a-knight-1.webp",
         "imageFile": "A Knight Garment1.png"
       },
@@ -11880,6 +11933,7 @@
         "name": "Ghost Predator of HK",
         "description": "Knowing to return after losing one's way is the best course of action.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/an-an-lee-1.webp",
         "imageFile": "An-an Lee Garment1.png"
       },
@@ -12093,6 +12147,7 @@
         "name": "The Great Show",
         "description": "Greeted with thunderous applause and cheers, she is a woman of ambition and adventure, like the golden pearl on Lady Luck's ear.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/centurion-1.webp",
         "imageFile": "Centurion Garment1.png"
       },
@@ -12299,6 +12354,7 @@
         "name": "The Druid",
         "description": "She returned to the top of the oak tree, feeling as if she were back in her mother's arms.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/druvis-iii-1.webp",
         "imageFile": "Druvis III Garment1.png"
       },
@@ -12512,6 +12568,7 @@
         "name": "Lady of the Evernight",
         "description": "Hot milk is always a guard in the dream. Its heat drives away fear of the unknown and the shadow from the past.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/eternity-1.webp",
         "imageFile": "Eternity Garment1.png"
       },
@@ -12725,6 +12782,7 @@
         "name": "Barents Sea Witch",
         "description": "She might have made a bit of trouble, but it was definitely harmless.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/lilya-1.webp",
         "imageFile": "Lilya Garment1.png"
       },
@@ -12939,6 +12997,7 @@
         "name": "Beware of Dog",
         "description": "Yes, that's right. Write down what I say. That's what you're for.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/medicine-pocket-1.webp",
         "imageFile": "Medicine Pocket Garment1.png"
       },
@@ -13153,6 +13212,7 @@
         "name": "Creator of the New Era",
         "description": "To: The Beautiful New Era.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/ms-newbabel-1.webp",
         "imageFile": "Ms. NewBabel Garment1.png"
       },
@@ -13363,6 +13423,7 @@
         "name": "A Flaring Star",
         "description": "She and everything she loves: nice rock music, a cool vehicle and a good friend.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/regulus-1.webp",
         "imageFile": "Regulus Garment1.png"
       },
@@ -13578,6 +13639,7 @@
         "name": "World on the Other Side",
         "description": "What other incredible things are awaiting her on the other side of the world?",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/sotheby-1.webp",
         "imageFile": "Sotheby Garment1.png"
       },
@@ -13792,6 +13854,7 @@
         "name": "The New \"Red Queen\"",
         "description": "She's not red and certainly no queen, but that doesn't matter. It really doesn't.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/baby-blue-1.webp",
         "imageFile": "Baby Blue Garment1.png"
       },
@@ -13997,6 +14060,7 @@
         "name": "An Uninvited Guest",
         "description": "Don't worry.\nShe will be here, very soon.\nVerrrry sooooon!",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/balloon-party-1.webp",
         "imageFile": "Balloon Party Garment1.png"
       },
@@ -14203,6 +14267,7 @@
         "name": "The Misfit",
         "description": "The scarf can block the cold air, so can the books.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/bkornblume-1.webp",
         "imageFile": "Bkornblume Garment1.png"
       },
@@ -14408,6 +14473,7 @@
         "name": "The Tyrant in Illusion",
         "description": "She stood on the stage. That's her kingdom.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/charlie-1.webp",
         "imageFile": "Charlie Garment1.png"
       },
@@ -14613,6 +14679,7 @@
         "name": "The Best Angle",
         "description": "He takes photos of the cruel wars, in the best angle.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/click-1.webp",
         "imageFile": "Click Garment1.png"
       }
@@ -14810,6 +14877,7 @@
         "name": "Sword of Hamurabi",
         "description": "Her heart is as clear as a mirror and her sword shall slay all injustices.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/dikke-1.webp",
         "imageFile": "Dikke Garment1.png"
       },
@@ -15015,6 +15083,7 @@
         "name": "Chef de Madame",
         "description": "Standing gracefully on the pinnacle of the world, she is the the the the the best of all.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/matilda-1.webp",
         "imageFile": "Matilda Garment1.png"
       },
@@ -15229,6 +15298,7 @@
         "name": "Last Words",
         "description": "She doesn't want the museum to get too crowded.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/necrologist-1.webp",
         "imageFile": "Necrologist Garment1.png"
       },
@@ -15436,6 +15506,7 @@
         "name": "Parade Anthem",
         "description": "A new sky, an exotic journey, a perfect show, the beginning of a breathtaking story.",
         "source": "Clear Act 6 of the Beginning of the Tale to unlock.",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/sonetto-1.webp",
         "imageFile": "Sonetto Garment1.png"
       },
@@ -15650,6 +15721,7 @@
         "name": "Sweet Nighty Night",
         "description": "It is always difficult to have restful sleep at night. She is always busy panicking, comforting people and gazing at the beautiful ruins.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/sweetheart-1.webp",
         "imageFile": "Sweetheart Garment1.png"
       },
@@ -15857,6 +15929,7 @@
         "name": "Gent Cullinan",
         "description": "She is always ready with elegant words, eye-catching \"diamonds\" and sweet lies.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/tennant-1.webp",
         "imageFile": "Tennant Garment1.png"
       },
@@ -16072,6 +16145,7 @@
         "name": "Genius of Useless Inventions",
         "description": "They're very common, or at least they should be.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/x-1.webp",
         "imageFile": "X Garment1.png"
       },
@@ -16256,6 +16330,7 @@
         "name": "Bunny Girl of the Year",
         "description": "She did it. She deserves it. You deserve this honor, pretty lady.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/bunny-bunny-1.webp",
         "imageFile": "Bunny Bunny Garment1.png"
       },
@@ -16439,6 +16514,7 @@
         "name": "Bouquet for the Bold",
         "description": "She believes that her pain worsening is a sign of recovery.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/cristallo-1.webp",
         "imageFile": "Cristallo Garment1.png"
       },
@@ -16631,6 +16707,7 @@
         "name": "The Sixth Sense",
         "description": "All work and no play makes Jack a dull boy.",
         "source": "- Available for free from UTTU Flash Gathering: A Night Visit to the Lake in Version 1.2\n- Rewards Revisited Miracle Mart during Version 2.6",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/eagle-2.webp",
         "imageFile": "Eagle Garment2.png"
       },
@@ -16815,6 +16892,7 @@
         "name": "The Great Jarl Erick",
         "description": "The voyage of the brave, the triumph of the viking, and the long-anticipated reunion on the glory day.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/erick-1.webp",
         "imageFile": "Erick Garment1.png"
       },
@@ -16999,6 +17077,7 @@
         "name": "The Instrumentalist & Rationalist",
         "description": "After the 7th round of hand cleaning today, she is now even more afraid of dust.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/mesmer-jr-1.webp",
         "imageFile": "Mesmer Jr. Garment1.png"
       },
@@ -17182,6 +17261,7 @@
         "name": "Black Rifle",
         "description": "Stroking the silver bullets, the axe blade and the charred muzzle, she wreaked another vengeance.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/mondlicht-1.webp",
         "imageFile": "Mondlicht Garment1.png"
       },
@@ -17366,6 +17446,7 @@
         "name": "Another Answer",
         "description": "But the patterns on ceramics are not limited to one kind, nor are her answers to the question.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/ms-moissan-1.webp",
         "imageFile": "Ms. Moissan Garment1.png"
       },
@@ -17550,6 +17631,7 @@
         "name": "A Midsummer Night's Dream",
         "description": "Fate might just be a carrot which has been hung askew accidentally. Thankfully, it still tastes alright.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/nick-bottom-1.webp",
         "imageFile": "Nick Bottom Garment1.png"
       },
@@ -17734,6 +17816,7 @@
         "name": "When the Bell Rings",
         "description": "The hands on the pocket watch are pointing to the right hour. It's time to knock off.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/oliver-fog-1.webp",
         "imageFile": "Oliver Fog Garment1.png"
       },
@@ -17918,6 +18001,7 @@
         "name": "Summertime Shyness",
         "description": "It's always good to have more friends. Maybe it's the same with legs.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/poltergeist-1.webp",
         "imageFile": "Poltergeist Garment1.png"
       },
@@ -18103,6 +18187,7 @@
         "name": "Catcher in the Rye",
         "description": "He meows, purrs and likes the strange thing on his neck.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/rabies-1.webp",
         "imageFile": "Rabies Garment1.png"
       },
@@ -18287,6 +18372,7 @@
         "name": "The Girl in the Frame",
         "description": "She will stay mum... anyway, just tell her the secret!",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/ttt-1.webp",
         "imageFile": "TTT Garment1.png"
       },
@@ -18472,6 +18558,7 @@
         "name": "The Loner",
         "description": "They talk about everything under the sun.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/zima-1.webp",
         "imageFile": "Зима Garment1.png"
       },
@@ -18823,6 +18910,7 @@
         "name": "Dressage",
         "description": "The combination of speed and grace is indeed possible.",
         "source": "Available for free from UTTU Flash Gathering: The Epic of Runners in Version 1.5",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/darley-clatter-1.webp",
         "imageFile": "Darley Clatter Garment1.png"
       }
@@ -19003,6 +19091,7 @@
     "image": "/images/arcanists/john-titor.webp",
     "imageFile": "John Titor.png",
     "insightImage": "/images/arcanists/insight/john-titor.webp",
+    "insightSameAsPortrait": true,
     "source": "https://reverse1999.fandom.com/wiki/John_Titor"
   },
   {
@@ -19167,6 +19256,7 @@
         "name": "Antinomies",
         "description": "Mathematics is a vast castle one could explore for all eternity.",
         "source": "Available for free from UTTU Flash Gathering: Wandering on the Shore in Version 1.4.",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/la-source-1.webp",
         "imageFile": "La Source Garment1.png"
       }
@@ -19339,6 +19429,7 @@
         "name": "The Adventure on The Mountains",
         "description": "The wrong path up the mountain, the right time for admiring the sunset.",
         "source": "Available for free from UTTU Flash Gathering: The First Epic in Version 1.3.",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/leilani-1.webp",
         "imageFile": "Leilani Garment1.png"
       }
@@ -19508,6 +19599,7 @@
     "image": "/images/arcanists/onion.webp",
     "imageFile": "ONiON.png",
     "insightImage": "/images/arcanists/insight/onion.webp",
+    "insightSameAsPortrait": true,
     "source": "https://reverse1999.fandom.com/wiki/ONiON"
   },
   {
@@ -19680,6 +19772,7 @@
     "image": "/images/arcanists/the-fool.webp",
     "imageFile": "The Fool.png",
     "insightImage": "/images/arcanists/insight/the-fool.webp",
+    "insightSameAsPortrait": true,
     "source": "https://reverse1999.fandom.com/wiki/The_Fool"
   },
   {
@@ -19853,6 +19946,7 @@
     "image": "/images/arcanists/twins-sleep.webp",
     "imageFile": "Twins Sleep.png",
     "insightImage": "/images/arcanists/insight/twins-sleep.webp",
+    "insightSameAsPortrait": true,
     "source": "https://reverse1999.fandom.com/wiki/Twins_Sleep"
   },
   {
@@ -20015,6 +20109,7 @@
     "image": "/images/arcanists/door.webp",
     "imageFile": "Door.png",
     "insightImage": "/images/arcanists/insight/door.webp",
+    "insightSameAsPortrait": true,
     "source": "https://reverse1999.fandom.com/wiki/Door"
   },
   {
@@ -20465,6 +20560,7 @@
         "name": "Birth of Spring",
         "description": "When the lake is only a lake. When she is only herself.",
         "source": "",
+        "duplicateOfInsight": true,
         "image": "/images/arcanists/skins/lady-by-the-lake-1.webp",
         "imageFile": "Lady by the Lake Garment1.png"
       }

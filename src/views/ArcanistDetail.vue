@@ -33,7 +33,8 @@ const tabs = computed(() => TABS.filter((name) => name !== 'Voice' || voices.val
 
 const tab = ref('Overview');
 // Open on the Insight II splash when it exists; the portrait is the fallback.
-const initialArt = () => (arcanist.value?.insightImage ? 1 : 0);
+const initialArt = () =>
+  arcanist.value?.insightImage && !arcanist.value?.insightSameAsPortrait ? 1 : 0;
 const art = ref(initialArt());
 
 watch(
@@ -59,14 +60,17 @@ const nativeNames = computed(() => {
 });
 
 // Insight I portrait, Insight II splash art, then every skin with art.
+// Some garments reuse the Insight II splash (the Insight outfit itself), so
+// their thumbnails would only repeat the picture — skip them.
 const gallery = computed(() => {
   const a = arcanist.value;
   if (!a) return [];
   const items = [];
-  if (a.image) items.push({ key: 'base', label: 'Insight I', image: a.image });
+  const baseIsInsight = a.insightSameAsPortrait && a.insightImage;
+  if (a.image && !baseIsInsight) items.push({ key: 'base', label: 'Insight I', image: a.image });
   if (a.insightImage) items.push({ key: 'insight-2', label: 'Insight II', image: a.insightImage });
   for (const skin of a.skins || []) {
-    if (!skin.image) continue;
+    if (!skin.image || skin.duplicateOfInsight) continue;
     items.push({
       key: `skin-${skin.index}`,
       label: skin.name,
@@ -133,7 +137,7 @@ const resonanceMilestones = computed(() =>
     <RouterLink to="/" class="back">← All arcanists</RouterLink>
 
     <div class="arc">
-      <div class="arc__artcol">
+      <div class="arc__artcol" :class="{ 'arc__artcol--single': gallery.length <= 1 }">
         <figure class="arc__stage">
           <img
             v-if="activeArt"

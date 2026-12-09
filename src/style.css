@@ -1217,6 +1217,15 @@ main {
   align-items: start;
 }
 
+/* No thumbnail rail (single artwork): let the splash use the full column. */
+.arc__artcol--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.arc__artcol--single .arc__stage {
+  grid-column: 1;
+}
+
 .arc__stage {
   grid-column: 2;
   margin: 0;
