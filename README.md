@@ -18,7 +18,7 @@ Situs dibangun dengan **Vue 3 + Vite** dan dirancang untuk di-deploy sebagai sit
 - **Metode:** pengambilan data melalui MediaWiki API (Reverse: 1999 Wiki), penggabungan
   aset dari proyek komunitas Kornblume, transformasi ke JSON, lalu disajikan sebagai
   *single-page application*.
-- **Hasil:** 104 arcanist, 101 material, dan 105 stage terindeks (per Desember 2026).
+- **Hasil:** 104 arcanist, 95 material, dan 105 stage terindeks (per Desember 2026).
 
 ---
 
@@ -38,6 +38,8 @@ Situs dibangun dengan **Vue 3 + Vite** dan dirancang untuk di-deploy sebagai sit
 
 ### Material
 - Daftar material per item dengan ikon, rarity, kategori, dan deskripsi.
+- **Resep crafting Wilderness**: bahan beserta jumlahnya, lalu hasil yang dibuat.
+  Setiap bahan bisa diklik untuk membuka detail material tersebut.
 - Stage yang menjatuhkan material tersebut, diurutkan berdasarkan **persentase drop**
   (bisa diubah ke terendah atau nama stage).
 - Daftar arcanist yang memakai material tersebut.

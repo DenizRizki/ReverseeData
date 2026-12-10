@@ -18,7 +18,8 @@ export const CATEGORY_ORDER = [
 
 const materialsByName = new Map();
 
-function add({ name, id, category, rarity, description }) {
+function add({ name: rawName, id, category, rarity, description }) {
+  const name = ALIASES[rawName] || rawName;
   if (materialsByName.has(name)) return;
   materialsByName.set(name, {
     name,
