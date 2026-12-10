@@ -28,8 +28,7 @@ import arcanists from '../data/arcanists.json';
     <h2 class="section-title">Built for looking things up.</h2>
     <p class="about__lede">
       ReverseeData is an unofficial fan database for Reverse: 1999. Arcanist profiles,
-      insight materials, skins and stage drops are collected from the community wiki, with
-      item and stage artwork from the Kornblume project.
+      insight materials, skins and stage drops are collected from the community wiki.
     </p>
     <dl class="info-grid about__facts">
       <div class="info-row">
