@@ -1,6 +1,7 @@
 import items from './data/items.json';
 import arcanists from './data/arcanists.json';
 import stagesData from './data/stages.json';
+import recipesData from './data/recipes.json';
 import { ALIASES, EXTRA } from './items';
 
 // Display order from the Kornblume set; "Other" catches wiki-only additions.
@@ -25,6 +26,7 @@ function add({ name, id, category, rarity, description }) {
     category,
     rarity,
     description,
+    recipe: recipesData[name]?.ingredients ?? null,
     stages: [],
     users: [],
   });

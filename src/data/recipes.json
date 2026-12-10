@@ -1,0 +1,678 @@
+{
+  "Bifurcated Skeleton": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Esoteric Bones",
+        "count": 3
+      },
+      {
+        "name": "Rough Silver Ingot",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Biting Box": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Liquefied Terror",
+        "count": 3
+      },
+      {
+        "name": "Spell of Fortune",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Bogeyman": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Biting Box",
+        "count": 3
+      },
+      {
+        "name": "Holy Silver",
+        "count": 1
+      },
+      {
+        "name": "Prophetic Bird",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Brief Cacophony": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Moment of Dissonance",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 150
+      }
+    ]
+  },
+  "Clawed Pendulum": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Solidus",
+        "count": 2
+      },
+      {
+        "name": "Rough Silver Ingot",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 400
+      }
+    ]
+  },
+  "Emerald Slate": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Red Lacquer Slab",
+        "count": 3
+      },
+      {
+        "name": "Winged Key",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Esoteric Bones": {
+    "rarity": 3,
+    "ingredients": [
+      {
+        "name": "Shattered Bones",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 150
+      }
+    ]
+  },
+  "Fruit of Good and Evil": {
+    "rarity": 6,
+    "ingredients": [
+      {
+        "name": "Bogeyman",
+        "count": 1
+      },
+      {
+        "name": "Incorrupt Monkeypaw",
+        "count": 1
+      },
+      {
+        "name": "Prophetic Bird",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 800
+      }
+    ]
+  },
+  "Glowing Mothwing": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Winged Key",
+        "count": 3
+      },
+      {
+        "name": "Salted Mandrake",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Goldbell Spirit Bottle": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Golden Grass Incense",
+        "count": 3
+      },
+      {
+        "name": "Clawed Pendulum",
+        "count": 1
+      },
+      {
+        "name": "Bifurcated Skeleton",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Golden Beetle": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Solidus",
+        "count": 2
+      },
+      {
+        "name": "Esoteric Bones",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 400
+      }
+    ]
+  },
+  "Golden Compass": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Golden Beetle",
+        "count": 2
+      },
+      {
+        "name": "Bifurcated Skeleton",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Golden Fleece": {
+    "rarity": 6,
+    "ingredients": [
+      {
+        "name": "Platinum Ouija",
+        "count": 2
+      },
+      {
+        "name": "Bifurcated Skeleton",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 800
+      }
+    ]
+  },
+  "Golden Grass Incense": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Fox Tail",
+        "count": 3
+      },
+      {
+        "name": "Cicada Wings",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Goose Neck": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Perpetual Cog",
+        "count": 3
+      },
+      {
+        "name": "Spell of Fortune",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "HF Polarization": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "MF Polarization",
+        "count": 3
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 200
+      }
+    ]
+  },
+  "Holy Silver": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Rough Silver Ingot",
+        "count": 3
+      },
+      {
+        "name": "Liquefied Terror",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Incorrupt Monkeypaw": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Salted Mandrake",
+        "count": 3
+      },
+      {
+        "name": "Bifurcated Skeleton",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Jeweled Egg": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Sharp Needle",
+        "count": 3
+      },
+      {
+        "name": "Fox Tail",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Liquefied Terror": {
+    "rarity": 3,
+    "ingredients": [
+      {
+        "name": "Trembling Tooth",
+        "count": 3
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 150
+      }
+    ]
+  },
+  "MF Polarization": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "LF Polarization",
+        "count": 3
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 100
+      }
+    ]
+  },
+  "Milled Magnesia": {
+    "rarity": 3,
+    "ingredients": [
+      {
+        "name": "Magnesia Crystal",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 150
+      }
+    ]
+  },
+  "Mistilteinn": {
+    "rarity": 6,
+    "ingredients": [
+      {
+        "name": "Wyrmling Skeleton",
+        "count": 2
+      },
+      {
+        "name": "Holy Silver",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 800
+      }
+    ]
+  },
+  "Murmur of Insanity": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Prophetic Bird",
+        "count": 3
+      },
+      {
+        "name": "Salted Mandrake",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Platinum Ouija": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Clawed Pendulum",
+        "count": 2
+      },
+      {
+        "name": "Holy Silver",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Prophetic Bird": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Spell of Fortune",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Red Lacquer Slab": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Cicada Wings",
+        "count": 3
+      },
+      {
+        "name": "Milled Magnesia",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Rheingold": {
+    "rarity": 6,
+    "ingredients": [
+      {
+        "name": "Watch Core",
+        "count": 1
+      },
+      {
+        "name": "Goldbell Spirit Bottle",
+        "count": 1
+      },
+      {
+        "name": "Biting Box",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 800
+      }
+    ]
+  },
+  "Rhizobox Rabbit": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Jeweled Egg",
+        "count": 3
+      },
+      {
+        "name": "Golden Beetle",
+        "count": 1
+      },
+      {
+        "name": "Holy Silver",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Rough Silver Ingot": {
+    "rarity": 3,
+    "ingredients": [
+      {
+        "name": "Silver Ore",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 150
+      }
+    ]
+  },
+  "Salted Mandrake": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Milled Magnesia",
+        "count": 3
+      },
+      {
+        "name": "Esoteric Bones",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Serpent Scepter": {
+    "rarity": 6,
+    "ingredients": [
+      {
+        "name": "Glowing Mothwing",
+        "count": 1
+      },
+      {
+        "name": "Golden Compass",
+        "count": 1
+      },
+      {
+        "name": "Salted Mandrake",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 800
+      }
+    ]
+  },
+  "Silver Bullet": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Holy Silver",
+        "count": 3
+      },
+      {
+        "name": "Bifurcated Skeleton",
+        "count": 1
+      },
+      {
+        "name": "Salted Mandrake",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Solidus": {
+    "rarity": 3,
+    "ingredients": [
+      {
+        "name": "Silver Ore",
+        "count": 5
+      },
+      {
+        "name": "Spell of Banishing",
+        "count": 5
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 200
+      }
+    ]
+  },
+  "Sonorous Knell": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Brief Cacophony",
+        "count": 3
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Spell of Fortune": {
+    "rarity": 3,
+    "ingredients": [
+      {
+        "name": "Spell of Banishing",
+        "count": 4
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 150
+      }
+    ]
+  },
+  "Walking Terror": {
+    "rarity": 6,
+    "ingredients": [
+      {
+        "name": "Rhizobox Rabbit",
+        "count": 1
+      },
+      {
+        "name": "Emerald Slate",
+        "count": 1
+      },
+      {
+        "name": "Clawed Pendulum",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 800
+      }
+    ]
+  },
+  "Watch Core": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Goose Neck",
+        "count": 3
+      },
+      {
+        "name": "Holy Silver",
+        "count": 1
+      },
+      {
+        "name": "Biting Box",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  },
+  "Winged Key": {
+    "rarity": 4,
+    "ingredients": [
+      {
+        "name": "Cicada Wings",
+        "count": 3
+      },
+      {
+        "name": "Milled Magnesia",
+        "count": 1
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 300
+      }
+    ]
+  },
+  "Wyrmling Skeleton": {
+    "rarity": 5,
+    "ingredients": [
+      {
+        "name": "Bifurcated Skeleton",
+        "count": 3
+      },
+      {
+        "name": "Biting Box",
+        "count": 2
+      },
+      {
+        "name": "Sharpodonty",
+        "count": 500
+      }
+    ]
+  }
+}

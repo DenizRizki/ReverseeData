@@ -35,6 +35,8 @@ const filtered = computed(() => {
 
 const current = computed(() => materials.find((material) => material.name === selected.value));
 const panel = ref(null);
+const materialNames = new Set(materials.map((material) => material.name));
+const recipe = computed(() => current.value?.recipe ?? []);
 
 async function selectMaterial(name) {
   selected.value = name;
@@ -127,6 +129,35 @@ function barWidth(rate) {
         </header>
 
         <p v-if="current.description" class="mat-desc">{{ current.description }}</p>
+
+        <section v-if="recipe.length" class="mat-block mat-block--recipe">
+          <div class="mat-block__head">
+            <h3>Crafting</h3>
+            <span class="mat-craft__where">Craft in the Wilderness</span>
+          </div>
+          <div class="mat-craft">
+            <div class="mat-craft__ingredients">
+              <button
+                v-for="ingredient in recipe"
+                :key="ingredient.name"
+                type="button"
+                class="mat-craft__chip"
+                :class="{ 'is-link': materialNames.has(ingredient.name) }"
+                :aria-label="materialNames.has(ingredient.name) ? `Open ${ingredient.name}` : ingredient.name"
+                @click="materialNames.has(ingredient.name) && selectMaterial(ingredient.name)"
+              >
+                <MaterialIcon :name="ingredient.name" />
+                <span class="mat-craft__label">{{ ingredient.name }}</span>
+                <span class="mat-craft__count">×{{ ingredient.count }}</span>
+              </button>
+            </div>
+            <span class="mat-craft__arrow" aria-hidden="true">→</span>
+            <div class="mat-craft__result">
+              <MaterialIcon :name="current.name" />
+              <span class="mat-craft__label">{{ current.name }}</span>
+            </div>
+          </div>
+        </section>
 
         <section class="mat-block">
           <div class="mat-block__head">

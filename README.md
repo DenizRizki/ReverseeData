@@ -78,10 +78,11 @@ Reverseedata/
 │   ├── favicon.svg
 │   └── _redirects           # fallback SPA untuk Netlify
 ├── scripts/
-│   └── scrape-arcanists.mjs # scraper data arcanist dari Fandom
+│   ├── scrape-arcanists.mjs # scraper data arcanist dari Fandom
+│   └── scrape-recipes.mjs   # scraper resep crafting dari Fandom
 ├── src/
 │   ├── components/          # ArcanistCard, MaterialIcon
-│   ├── data/                # arcanists, items, stages, kornblume, levelExp
+│   ├── data/                # arcanists, items, stages, kornblume, recipes, levelExp
 │   ├── views/               # ArcanistList, ArcanistDetail, MaterialList,
 │   │                        # StageList, AboutView, ErrorView
 │   ├── router.js
@@ -129,11 +130,28 @@ Skrip `scripts/scrape-arcanists.mjs`:
 Gambar yang sudah ada tidak diunduh ulang, sehingga scraper aman dijalankan berulang.
 Fandom API membutuhkan `User-Agent` dan `Referer` saat mengunduh gambar.
 
+### Scraper resep crafting
+
+```bash
+bun run scrape:recipes
+```
+
+Skrip `scripts/scrape-recipes.mjs`:
+
+1. Mengambil seluruh halaman material dari kategori wiki.
+2. Membaca baris `Craft in the Wilderness` pada infobox tiap item.
+3. Menyimpan daftar bahan dan jumlahnya ke `src/data/recipes.json`.
+
+Resep dipakai panel material untuk menampilkan komposisi crafting: ikon bahan
+beserta jumlah, lalu hasil yang dibuat. Setiap bahan bisa diklik untuk membuka
+detail material tersebut.
+
 ### Data pendukung
 
 - `src/data/items.json` — daftar material Kornblume (Id, nama, rarity, kategori).
 - `src/data/stages.json` — snapshot drop stage 3.3.
 - `src/data/kornblume.json` — material promotion Insight dan Resonance per arcanist.
+- `src/data/recipes.json` — resep crafting Wilderness (bahan + jumlah) per material.
 - `src/data/levelExp.json` — total Dust/Sharpodonty per rarity dan Insight.
 
 ---
