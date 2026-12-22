@@ -1332,15 +1332,11 @@ main {
     var(--paper-2);
 }
 
-/* Fill the stage frame at a consistent, large size for both wide and tall
-   splash art instead of shrinking landscape pieces to fit inside the frame. */
 .arc__stage img {
   display: block;
   width: 100%;
-  height: auto;
   aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: center 35%;
+  object-fit: contain;
 }
 
 .arc__fallback {
