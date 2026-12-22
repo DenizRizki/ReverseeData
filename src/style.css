@@ -1332,15 +1332,15 @@ main {
     var(--paper-2);
 }
 
-/* Let the artwork keep its natural aspect ratio so wide or tall splashes
-   fill the stage instead of being letterboxed inside a fixed 3:4 frame. */
+/* Fill the stage frame at a consistent, large size for both wide and tall
+   splash art instead of shrinking landscape pieces to fit inside the frame. */
 .arc__stage img {
   display: block;
-  width: auto;
+  width: 100%;
   height: auto;
-  max-width: 100%;
-  max-height: min(78vh, 860px);
-  margin-inline: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 35%;
 }
 
 .arc__fallback {
