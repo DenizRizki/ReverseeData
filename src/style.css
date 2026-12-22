@@ -596,10 +596,12 @@ main {
     opacity 0.25s ease, filter 0.25s ease;
 }
 
-/* Focus the hovered card by blurring and dimming its neighbours. */
+/* Focus the hovered card by blurring and dimming its neighbours.
+   Delay the blur so it only kicks in after the pointer has rested on a card. */
 .grid:has(.card:hover) .card:not(:hover) {
   opacity: 0.42;
   filter: blur(2px) saturate(0.7);
+  transition-delay: 4s;
 }
 
 .card:hover {
@@ -1330,11 +1332,15 @@ main {
     var(--paper-2);
 }
 
+/* Let the artwork keep its natural aspect ratio so wide or tall splashes
+   fill the stage instead of being letterboxed inside a fixed 3:4 frame. */
 .arc__stage img {
   display: block;
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: contain;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(78vh, 860px);
+  margin-inline: auto;
 }
 
 .arc__fallback {

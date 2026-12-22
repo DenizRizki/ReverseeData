@@ -8,6 +8,19 @@ const props = defineProps({
 
 const accent = computed(() => afflatusColor(props.arcanist.attribute));
 const imageFailed = ref(false);
+
+// Portraits whose subject sits lower (or higher) than the standard crop.
+const FOCUS_Y = {
+  sentinel: '30%',
+  ulu: '60%',
+  cristallo: '18%',
+  'mesmer-jr': '20%',
+  'balloon-party': '25%',
+};
+const imageStyle = computed(() => {
+  const focus = FOCUS_Y[props.arcanist.id];
+  return focus ? { objectPosition: `center ${focus}` } : undefined;
+});
 const initials = computed(() =>
   props.arcanist.title
     .replace(/[^\p{L}\p{N} ]/gu, '')
@@ -27,6 +40,7 @@ const initials = computed(() =>
         v-if="arcanist.image && !imageFailed"
         :src="arcanist.image"
         :alt="arcanist.title"
+        :style="imageStyle"
         loading="lazy"
         @error="imageFailed = true"
       />
